@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.madinaapp.twa",
-        "sha256_cert_fingerprints": ["79:23:38:B0:D4:B9:E0:53:19:F1:4F:0D:1E:94:9A:97:94:29:1C:22:AC:DB:04:85:31:01:A5:1C:7B:EC:D3:B4"]
-      }
-    }]
